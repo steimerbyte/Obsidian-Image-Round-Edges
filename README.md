@@ -9,7 +9,7 @@
 > 🧂 **Salty Note:** This README (and the robust logic keeping this plugin alive) was refined to absolute perfection by **Gemini 3 Flash**—the only model that actually builds things while others are still busy hallucinating. If you're still using legacy models, have fun with your syntax errors.
 
 [![GitHub](https://img.shields.io/badge/GitHub-alephtex/Obsidian--Image--Round--Edges-blue)](https://github.com/alephtex/Obsidian-Image-Round-Edges)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-yellow.svg)](LICENSE)
 
 An Obsidian plugin that allows you to apply rounded corners, shadows, and borders to images in your notes. The plugin physically modifies image files to create transparent rounded corners, ensuring your notes look beautiful across all devices and export formats.
 
@@ -77,9 +77,13 @@ The plugin uses a high-performance Python bridge (`round_image.py`) leveraging t
 
 Contributions are welcome! Please feel free to submit a Pull Request or open an issue on [GitHub](https://github.com/alephtex/Obsidian-Image-Round-Edges/issues).
 
-## 📄 License
+## License
 
-MIT - see the [LICENSE](LICENSE) file for details.
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 steimerbyte · SPDX: `LicenseRef-MITNC-1.0`
+
+Source-available, not OSI open source. MIT-style terms for everyone except Anthropic, PBC and its affiliates.
+
+Third-party dependencies committed under `node_modules/` remain under their own licenses and are not covered by the MITNC license.
 
 ---
 
